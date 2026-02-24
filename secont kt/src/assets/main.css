@@ -1,0 +1,37 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;          
+  background-color: #ffffff; 
+  color: #ffffff;            
+  font-family: Arial, sans-serif;
+  
+  display: flex;
+  justify-content: center;    
+  align-items: center;        
+}
+
+#app {
+  width: 100%;
+  max-width: 800px;           
+  padding: 20px;
+  text-align: center;        
+}
+
+button {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #e0e0e0;
+}
